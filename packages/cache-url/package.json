@@ -35,7 +35,7 @@
   "homepage": "https://github.com/ampproject/amp-toolbox/tree/master/packages/cache-url",
   "dependencies": {
     "punycode": "2.1.1",
-    "url-parse": "1.4.7"
+    "url-parse": "1.5.9"
   },
   "gitHead": "e2bea7ac7d4cb6a57d196e124ee8a5f818123a02"
 }
